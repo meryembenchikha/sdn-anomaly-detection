@@ -1,0 +1,2 @@
+nombre_total_paquets,nombre_colonnes,nombre_caracteristiques_modele,nombre_classes,nombre_campagnes,nombre_captures_pcap,valeurs_manquantes,echantillons_entrainement,echantillons_test,campagnes_entrainement,campagne_test
+5243,15,8,4,3,18,0,3470,1773,campaign_20261129_183728;campaign_20261129_183900,campaign_20261129_184051

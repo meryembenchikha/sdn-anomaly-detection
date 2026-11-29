@@ -1,0 +1,13 @@
+Modele : KNN
+Campagne de test : campaign_20261129_184051
+
+                      precision    recall  f1-score   support
+
+              benign       1.00      1.00      1.00      1163
+controlled_icmp_test       1.00      1.00      1.00       200
+ controlled_syn_test       1.00      1.00      1.00       300
+ controlled_udp_test       0.98      1.00      0.99       110
+
+            accuracy                           1.00      1773
+           macro avg       0.99      1.00      1.00      1773
+        weighted avg       1.00      1.00      1.00      1773

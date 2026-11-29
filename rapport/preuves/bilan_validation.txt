@@ -1,0 +1,33 @@
+BILAN DE VALIDATION DU PROJET SDN-IA
+
+1. Réseau SDN :
+   Mininet + Open vSwitch + contrôleur Ryu.
+   Switch connecté au contrôleur.
+
+2. Dataset :
+   5243 paquets, 18 captures PCAP, 3 campagnes.
+   8 caractéristiques, 4 classes, aucune valeur manquante.
+
+3. Apprentissage :
+   Random Forest, 300 arbres.
+   Validation Leave-One-Campaign-Out : 3 folds.
+   Rappel de détection hors ligne : 100 % sur les attaques contrôlées.
+
+4. Déploiement :
+   Service ML opérationnel.
+   Prédiction intégrée au contrôleur Ryu.
+
+5. Détection et blocage :
+   Attaque SYN détectée.
+   Blocage après 5 confirmations.
+   Règle OpenFlow DROP observée.
+   82 paquets comptabilisés par la règle.
+
+6. Trafic légitime :
+   Communication h2 vers le serveur validée.
+   10 paquets reçus sur 10 lors du test.
+
+7. Limites :
+   Scénarios contrôlés dans Mininet.
+   Généralisation sur un réseau réel non encore évaluée.
+   Le rappel hors ligne ne représente pas le taux de blocage en temps réel.

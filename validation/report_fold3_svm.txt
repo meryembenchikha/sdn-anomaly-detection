@@ -1,0 +1,13 @@
+Modele : SVM
+Campagne de test : campaign_20261129_184051
+
+                      precision    recall  f1-score   support
+
+              benign       1.00      0.98      0.99      1163
+controlled_icmp_test       0.90      1.00      0.95       200
+ controlled_syn_test       1.00      1.00      1.00       300
+ controlled_udp_test       1.00      1.00      1.00       110
+
+            accuracy                           0.99      1773
+           macro avg       0.98      1.00      0.99      1773
+        weighted avg       0.99      0.99      0.99      1773

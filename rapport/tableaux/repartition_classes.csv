@@ -1,0 +1,5 @@
+classe,nombre_paquets,pourcentage
+benign,3413,65.1
+controlled_syn_test,900,17.17
+controlled_icmp_test,600,11.44
+controlled_udp_test,330,6.29
