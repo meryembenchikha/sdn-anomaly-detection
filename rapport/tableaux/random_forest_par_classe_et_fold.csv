@@ -1,0 +1,13 @@
+fold,campagne_test,classe,precision,recall,f1_score,support
+1,campaign_20261129_183728,benign,1.0,1.0,1.0,1138
+1,campaign_20261129_183728,controlled_icmp_test,1.0,1.0,1.0,200
+1,campaign_20261129_183728,controlled_syn_test,1.0,1.0,1.0,300
+1,campaign_20261129_183728,controlled_udp_test,1.0,1.0,1.0,110
+2,campaign_20261129_183900,benign,1.0,1.0,1.0,1112
+2,campaign_20261129_183900,controlled_icmp_test,1.0,1.0,1.0,200
+2,campaign_20261129_183900,controlled_syn_test,1.0,1.0,1.0,300
+2,campaign_20261129_183900,controlled_udp_test,1.0,1.0,1.0,110
+3,campaign_20261129_184051,benign,1.0,1.0,1.0,1163
+3,campaign_20261129_184051,controlled_icmp_test,1.0,1.0,1.0,200
+3,campaign_20261129_184051,controlled_syn_test,1.0,1.0,1.0,300
+3,campaign_20261129_184051,controlled_udp_test,1.0,1.0,1.0,110

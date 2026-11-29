@@ -1,0 +1,1 @@
+{"status": "ok", "model": "RandomForestClassifier", "classes": ["benign", "controlled_icmp_test", "controlled_syn_test", "controlled_udp_test"], "features": ["protocol", "packet_length", "src_port", "dst_port", "tcp_flags", "icmp_type", "icmp_code", "inter_arrival_ms"]}

@@ -1,0 +1,4 @@
+campaign,benign,controlled_icmp_test,controlled_syn_test,controlled_udp_test
+campaign_20261129_183728,1138,200,300,110
+campaign_20261129_183900,1112,200,300,110
+campaign_20261129_184051,1163,200,300,110

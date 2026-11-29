@@ -1,0 +1,31 @@
+[DETECTION] 10.0.0.50 -> 10.0.0.100 | controlled_syn_test
+[CONFIRMATION] controlled_syn_test : 1/5 détections
+[DETECTION] 10.0.0.50 -> 10.0.0.100 | controlled_syn_test
+[CONFIRMATION] controlled_syn_test : 2/5 détections
+[DETECTION] 10.0.0.50 -> 10.0.0.100 | controlled_syn_test
+[CONFIRMATION] controlled_syn_test : 3/5 détections
+[DETECTION] 10.0.0.50 -> 10.0.0.100 | controlled_syn_test
+[CONFIRMATION] controlled_syn_test : 4/5 détections
+[DETECTION] 10.0.0.50 -> 10.0.0.100 | controlled_syn_test
+[BLOCAGE ACTIF] 10.0.0.50 -> 10.0.0.100 | protocole=6 | port=5201 | durée=30s
+[DETECTION] 10.0.0.50 -> 10.0.0.100 | controlled_syn_test
+[DETECTION] 10.0.0.50 -> 10.0.0.100 | controlled_syn_test
+[DETECTION] 10.0.0.50 -> 10.0.0.100 | controlled_syn_test
+[DETECTION] 10.0.0.50 -> 10.0.0.100 | controlled_syn_test
+[DETECTION] 10.0.0.50 -> 10.0.0.100 | controlled_syn_test
+[DETECTION] 10.0.0.50 -> 10.0.0.100 | controlled_syn_test
+[DETECTION] 10.0.0.50 -> 10.0.0.100 | controlled_syn_test
+[DETECTION] 10.0.0.50 -> 10.0.0.100 | controlled_syn_test
+[DETECTION] 10.0.0.50 -> 10.0.0.100 | controlled_syn_test
+[DETECTION] 10.0.0.50 -> 10.0.0.100 | controlled_syn_test
+[DETECTION] 10.0.0.50 -> 10.0.0.100 | controlled_syn_test
+[DETECTION] 10.0.0.50 -> 10.0.0.100 | controlled_syn_test
+[DETECTION] 10.0.0.50 -> 10.0.0.100 | controlled_syn_test
+[DETECTION] 10.0.0.50 -> 10.0.0.100 | controlled_syn_test
+[DETECTION] 10.0.0.50 -> 10.0.0.100 | controlled_syn_test
+[DETECTION] 10.0.0.50 -> 10.0.0.100 | controlled_syn_test
+[DETECTION] 10.0.0.50 -> 10.0.0.100 | controlled_syn_test
+[DETECTION] 10.0.0.50 -> 10.0.0.100 | controlled_syn_test
+[DETECTION] 10.0.0.50 -> 10.0.0.100 | controlled_syn_test
+[DETECTION] 10.0.0.50 -> 10.0.0.100 | controlled_syn_test
+[DETECTION] 10.0.0.50 -> 10.0.0.100 | controlled_syn_test
